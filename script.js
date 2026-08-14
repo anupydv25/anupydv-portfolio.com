@@ -10,7 +10,8 @@ function toggleMenu(){
    TYPING EFFECT
 ========================= */
 const text =
-"Full Stack Developer • App Developer • Graphics Designer • Building The Future";
+"Full Stack Developer • App Developer 
+• Building The Future";
 
 let index = 0;
 
@@ -125,11 +126,9 @@ const aiMessages = [
 
  "Welcome to Anupydv Universe 🚀",
 
- "I am Anup AI 🤖",
+ "I'm Anup AI 🤖",
 
- "Check projects and skills section 👨‍💻",
-
- "Future Full Stack Engineer detected ⚡"
+ "Check projects and skills section 👨‍💻",
 
 ];
 
@@ -189,7 +188,7 @@ musicBtn.addEventListener("click", () => {
     
     if (musicOn === false) {
       bgMusic.play().then(() => {
-        musicBtn.innerHTML = "🔇";
+        musicBtn.innerHTML = "🎶";
         musicOn = true;
       }).catch(err => {
         console.error('Play error:', err);
@@ -223,4 +222,4 @@ resumeBtn.addEventListener("click",(e)=>{
 /* =========================
    CONSOLE SIGNATURE
 ========================= */
-console.log("ANUPYDV Ultimate Portfolio Loaded 🚀");
+console.log("ANUP YADAV Ultimate Portfolio Loaded 🚀");
