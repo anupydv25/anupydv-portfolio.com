@@ -197,7 +197,7 @@ musicBtn.addEventListener("click", () => {
     } else {
       bgMusic.pause();
       musicBtn.innerHTML = "🎵";
-      musicOn = false;
+      musicOn = true;
     }
   } catch(error) {
     console.error('Click error:', error);
